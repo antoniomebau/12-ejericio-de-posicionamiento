@@ -1,0 +1,59 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.mainbox{
+    position: relative;
+    top: 30px;
+    border-radius: 8px;
+    border: #ed1e79 solid;
+    width: 200px;
+    height: 140px;
+    background-color: white;
+}
+.box1{
+    position: relative;
+    top: 15px;
+    left: 15px;
+    width: 190px;
+    height: 30px;
+}
+.box2{
+    position: relative;
+    top: 20px;
+    left: 15px;
+    width: 150px;
+    height: 100px;
+}
+
+.p-box1{
+    font-family: "segoe ui", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    color: black;
+    text-align: left;
+}
+
+.p-box2{
+    font-family: "segoe ui", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    color: black;
+    text-align: left;
+    font-weight: lighter;
+}
+
+.cage{
+    position: absolute;
+    height: 25px;
+    width: 25px;
+    border-radius: 4%;
+    top: 20px;
+    left: 20px;
+    font-size: 25px;
+    color: #ed1e79;
+    z-index: 10;
+    background-color: white;
+}
+
